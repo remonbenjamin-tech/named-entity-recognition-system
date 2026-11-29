@@ -1,12 +1,25 @@
-Named Entity Recognition System
+﻿# Named Entity Recognition System
+
+**End-to-end Named Entity Recognition with LSTM, BiLSTM, BiLSTM + CRF, and fine-tuned DistilBERT.**
+
+🏆 **Best Model:** Fine-tuned DistilBERT  
+📊 **Test Entity-Level F1:** 89.71%  
+🌐 **Live Demo:** https://huggingface.co/spaces/Remokhalil/named-entity-recognition-system
+
+## Live Application Demo
+
+ner_demo.png
+
+---
+
 An end-to-end Named Entity Recognition (NER) project that implements, trains, evaluates, and compares four deep-learning architectures on the CoNLL-2003 dataset.
 
 The system identifies four entity categories:
 
-PER — Person
-ORG — Organization
-LOC — Location
-MISC — Miscellaneous
+PER - Person
+ORG - Organization
+LOC - Location
+MISC - Miscellaneous
 The final model is deployed through a Gradio interface that highlights detected entities with color-coded labels.
 
 Project Overview
@@ -88,7 +101,7 @@ The transformer handles unfamiliar words using subword tokenization.
 CRF Boundary Analysis
 Adding the CRF increased test F1 from:
 
-84.56% → 85.19%
+84.56% â†’ 85.19%
 
 The analysis identified:
 
@@ -97,7 +110,7 @@ The analysis identified:
 Example correction
 Gold entity:
 
-Kenichi Shimokawa — PER
+Kenichi Shimokawa â€” PER
 
 BiLSTM:
 
@@ -112,7 +125,7 @@ The CRF version recovered the complete multi-token entity boundary.
 Example regression
 Gold entity:
 
-Hassan Abbas — PER
+Hassan Abbas â€” PER
 
 BiLSTM:
 
@@ -135,33 +148,33 @@ Alice works at Microsoft in London.
 
 Predicted entities:
 
-Alice → PER
-Microsoft → ORG
-London → LOC
+Alice â†’ PER
+Microsoft â†’ ORG
+London â†’ LOC
 The application displays predictions using color-coded entity spans.
 
 Project Structure
 named-entity-recognition-system/
-│
-├── app.py
-├── download_data.py
-├── explore_data.py
-├── preprocess.py
-├── prepare_batches.py
-├── build_embeddings.py
-│
-├── lstm_model.py
-├── crf.py
-│
-├── train_lstm.py
-├── train_bilstm.py
-├── train_bilstm_crf.py
-│
-├── evaluate_models.py
-├── analyze_boundaries.py
-│
-├── results/
-│
-├── requirements.txt
-├── .gitignore
-└── README.md
+â”‚
+â”œâ”€â”€ app.py
+â”œâ”€â”€ download_data.py
+â”œâ”€â”€ explore_data.py
+â”œâ”€â”€ preprocess.py
+â”œâ”€â”€ prepare_batches.py
+â”œâ”€â”€ build_embeddings.py
+â”‚
+â”œâ”€â”€ lstm_model.py
+â”œâ”€â”€ crf.py
+â”‚
+â”œâ”€â”€ train_lstm.py
+â”œâ”€â”€ train_bilstm.py
+â”œâ”€â”€ train_bilstm_crf.py
+â”‚
+â”œâ”€â”€ evaluate_models.py
+â”œâ”€â”€ analyze_boundaries.py
+â”‚
+â”œâ”€â”€ results/
+â”‚
+â”œâ”€â”€ requirements.txt
+â”œâ”€â”€ .gitignore
+â””â”€â”€ README.md
