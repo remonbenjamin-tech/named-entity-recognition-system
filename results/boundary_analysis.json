@@ -1,0 +1,3278 @@
+{
+  "summary": {
+    "definition": "Same-type overlapping incorrect span becomes an exact gold span, or the reverse.",
+    "sequences_compared": 3453,
+    "gold_entities_recovered_by_crf": 156,
+    "gold_entities_lost_with_crf": 182,
+    "boundary_corrections": 45,
+    "boundary_regressions": 31
+  },
+  "corrections": [
+    {
+      "sequence_id": 41,
+      "tokens": [
+        "Nader",
+        "Jokhadar",
+        "headed",
+        "a",
+        "cross",
+        "from",
+        "the",
+        "right",
+        "by",
+        "Ammar",
+        "Awad",
+        "into",
+        "the",
+        "top",
+        "right",
+        "corner",
+        "of",
+        "Kenichi",
+        "Shimokawa",
+        "'s",
+        "goal",
+        "."
+      ],
+      "gold_entity": {
+        "type": "PER",
+        "start": 17,
+        "end_exclusive": 19,
+        "text": "Kenichi Shimokawa"
+      },
+      "incorrect_overlapping_entities": [
+        {
+          "type": "PER",
+          "start": 17,
+          "end_exclusive": 18,
+          "text": "Kenichi"
+        }
+      ]
+    },
+    {
+      "sequence_id": 144,
+      "tokens": [
+        "Dutch",
+        "forward",
+        "Reggie",
+        "Blinker",
+        "had",
+        "his",
+        "indefinite",
+        "suspension",
+        "lifted",
+        "by",
+        "FIFA",
+        "on",
+        "Friday",
+        "and",
+        "was",
+        "set",
+        "to",
+        "make",
+        "his",
+        "Sheffield",
+        "Wednesday",
+        "comeback",
+        "against",
+        "Liverpool",
+        "on",
+        "Saturday",
+        "."
+      ],
+      "gold_entity": {
+        "type": "ORG",
+        "start": 19,
+        "end_exclusive": 21,
+        "text": "Sheffield Wednesday"
+      },
+      "incorrect_overlapping_entities": [
+        {
+          "type": "ORG",
+          "start": 19,
+          "end_exclusive": 20,
+          "text": "Sheffield"
+        }
+      ]
+    },
+    {
+      "sequence_id": 200,
+      "tokens": [
+        "League",
+        "duties",
+        "restricted",
+        "the",
+        "Barbarians",
+        "'",
+        "selectorial",
+        "options",
+        "but",
+        "they",
+        "still",
+        "boast",
+        "13",
+        "internationals",
+        "including",
+        "England",
+        "full-back",
+        "Tim",
+        "Stimpson",
+        "and",
+        "recalled",
+        "wing",
+        "Tony",
+        "Underwood",
+        ",",
+        "plus",
+        "All",
+        "Black",
+        "forwards",
+        "Ian",
+        "Jones",
+        "and",
+        "Norm",
+        "Hewitt",
+        "."
+      ],
+      "gold_entity": {
+        "type": "ORG",
+        "start": 26,
+        "end_exclusive": 28,
+        "text": "All Black"
+      },
+      "incorrect_overlapping_entities": [
+        {
+          "type": "ORG",
+          "start": 26,
+          "end_exclusive": 27,
+          "text": "All"
+        }
+      ]
+    },
+    {
+      "sequence_id": 349,
+      "tokens": [
+        "Result",
+        "of",
+        "the",
+        "second",
+        "leg",
+        "of",
+        "the",
+        "African",
+        "Cup",
+        "Winners",
+        "'",
+        "Cup",
+        "final",
+        "at",
+        "the",
+        "National",
+        "stadium",
+        "on",
+        "Friday",
+        ":",
+        "Arab",
+        "Contractors",
+        "(",
+        "Egypt",
+        ")",
+        "4",
+        "Sodigraf",
+        "(",
+        "Zaire",
+        ")",
+        "0",
+        "(",
+        "halftime",
+        "2-0",
+        ")"
+      ],
+      "gold_entity": {
+        "type": "ORG",
+        "start": 20,
+        "end_exclusive": 22,
+        "text": "Arab Contractors"
+      },
+      "incorrect_overlapping_entities": [
+        {
+          "type": "ORG",
+          "start": 20,
+          "end_exclusive": 21,
+          "text": "Arab"
+        }
+      ]
+    },
+    {
+      "sequence_id": 405,
+      "tokens": [
+        "(",
+        "Corrects",
+        "headline",
+        "from",
+        "NBA",
+        "to",
+        "NHL",
+        "and",
+        "corrects",
+        "team",
+        "name",
+        "in",
+        "second",
+        "result",
+        "from",
+        "La",
+        "Clippers",
+        "to",
+        "Ny",
+        "Islanders",
+        "."
+      ],
+      "gold_entity": {
+        "type": "ORG",
+        "start": 15,
+        "end_exclusive": 17,
+        "text": "La Clippers"
+      },
+      "incorrect_overlapping_entities": [
+        {
+          "type": "ORG",
+          "start": 15,
+          "end_exclusive": 16,
+          "text": "La"
+        }
+      ]
+    },
+    {
+      "sequence_id": 541,
+      "tokens": [
+        "NY",
+        "GIANTS",
+        "AT",
+        "MIAMI"
+      ],
+      "gold_entity": {
+        "type": "ORG",
+        "start": 0,
+        "end_exclusive": 2,
+        "text": "NY GIANTS"
+      },
+      "incorrect_overlapping_entities": [
+        {
+          "type": "ORG",
+          "start": 0,
+          "end_exclusive": 1,
+          "text": "NY"
+        },
+        {
+          "type": "ORG",
+          "start": 1,
+          "end_exclusive": 2,
+          "text": "GIANTS"
+        }
+      ]
+    },
+    {
+      "sequence_id": 700,
+      "tokens": [
+        "SOCCER",
+        "SHOWCASE-BETTING",
+        "ON",
+        "REAL",
+        "MADRID",
+        "V",
+        "BARCELONA",
+        "."
+      ],
+      "gold_entity": {
+        "type": "ORG",
+        "start": 3,
+        "end_exclusive": 5,
+        "text": "REAL MADRID"
+      },
+      "incorrect_overlapping_entities": [
+        {
+          "type": "ORG",
+          "start": 3,
+          "end_exclusive": 4,
+          "text": "REAL"
+        }
+      ]
+    },
+    {
+      "sequence_id": 829,
+      "tokens": [
+        "Lazio",
+        "(",
+        "12",
+        ")",
+        "v",
+        "AS",
+        "Roma",
+        "(",
+        "7",
+        ")",
+        "1930"
+      ],
+      "gold_entity": {
+        "type": "ORG",
+        "start": 5,
+        "end_exclusive": 7,
+        "text": "AS Roma"
+      },
+      "incorrect_overlapping_entities": [
+        {
+          "type": "ORG",
+          "start": 6,
+          "end_exclusive": 7,
+          "text": "Roma"
+        }
+      ]
+    },
+    {
+      "sequence_id": 890,
+      "tokens": [
+        "Klara",
+        "Gajduskova"
+      ],
+      "gold_entity": {
+        "type": "PER",
+        "start": 0,
+        "end_exclusive": 2,
+        "text": "Klara Gajduskova"
+      },
+      "incorrect_overlapping_entities": [
+        {
+          "type": "PER",
+          "start": 0,
+          "end_exclusive": 1,
+          "text": "Klara"
+        }
+      ]
+    },
+    {
+      "sequence_id": 935,
+      "tokens": [
+        "Switzerland",
+        "stands",
+        "accused",
+        "by",
+        "Senator",
+        "Alfonse",
+        "D'Amato",
+        ",",
+        "chairman",
+        "of",
+        "the",
+        "powerful",
+        "U.S.",
+        "Senate",
+        "Banking",
+        "Committee",
+        ",",
+        "of",
+        "agreeing",
+        "to",
+        "give",
+        "money",
+        "to",
+        "Poland",
+        "from",
+        "unclaimed",
+        "bank",
+        "accounts",
+        "of",
+        "Polish",
+        "citizens",
+        ",",
+        "as",
+        "part",
+        "of",
+        "an",
+        "accord",
+        "on",
+        "compensating",
+        "Swiss",
+        "nationals",
+        "whose",
+        "assets",
+        "had",
+        "been",
+        "seized",
+        "in",
+        "communist",
+        "Poland",
+        "."
+      ],
+      "gold_entity": {
+        "type": "ORG",
+        "start": 12,
+        "end_exclusive": 16,
+        "text": "U.S. Senate Banking Committee"
+      },
+      "incorrect_overlapping_entities": [
+        {
+          "type": "ORG",
+          "start": 12,
+          "end_exclusive": 13,
+          "text": "U.S."
+        },
+        {
+          "type": "ORG",
+          "start": 13,
+          "end_exclusive": 16,
+          "text": "Senate Banking Committee"
+        }
+      ]
+    },
+    {
+      "sequence_id": 1012,
+      "tokens": [
+        "Lang",
+        "said",
+        "he",
+        "supported",
+        "conditions",
+        "proposed",
+        "by",
+        "Britain",
+        "'s",
+        "Office",
+        "of",
+        "Fair",
+        "Trading",
+        ",",
+        "which",
+        "was",
+        "asked",
+        "to",
+        "examine",
+        "the",
+        "case",
+        "last",
+        "month",
+        "."
+      ],
+      "gold_entity": {
+        "type": "ORG",
+        "start": 9,
+        "end_exclusive": 13,
+        "text": "Office of Fair Trading"
+      },
+      "incorrect_overlapping_entities": [
+        {
+          "type": "ORG",
+          "start": 9,
+          "end_exclusive": 11,
+          "text": "Office of"
+        }
+      ]
+    },
+    {
+      "sequence_id": 1024,
+      "tokens": [
+        "Lang",
+        "said",
+        "responses",
+        "should",
+        "be",
+        "made",
+        "to",
+        "the",
+        "Office",
+        "of",
+        "Fair",
+        "Trading",
+        "by",
+        "Jan.",
+        "10",
+        ",",
+        "1997",
+        "."
+      ],
+      "gold_entity": {
+        "type": "ORG",
+        "start": 8,
+        "end_exclusive": 12,
+        "text": "Office of Fair Trading"
+      },
+      "incorrect_overlapping_entities": [
+        {
+          "type": "ORG",
+          "start": 8,
+          "end_exclusive": 10,
+          "text": "Office of"
+        }
+      ]
+    },
+    {
+      "sequence_id": 1064,
+      "tokens": [
+        "Electronic",
+        "Data",
+        "bags",
+        "flight",
+        "data",
+        "contract",
+        "."
+      ],
+      "gold_entity": {
+        "type": "ORG",
+        "start": 0,
+        "end_exclusive": 2,
+        "text": "Electronic Data"
+      },
+      "incorrect_overlapping_entities": [
+        {
+          "type": "ORG",
+          "start": 0,
+          "end_exclusive": 1,
+          "text": "Electronic"
+        }
+      ]
+    },
+    {
+      "sequence_id": 1130,
+      "tokens": [
+        "Thai",
+        "Resource",
+        "264",
+        "31/12",
+        "Ras",
+        "Tanura",
+        "/",
+        "Red",
+        "Sea",
+        "W46.50",
+        "Mobil",
+        "."
+      ],
+      "gold_entity": {
+        "type": "LOC",
+        "start": 4,
+        "end_exclusive": 6,
+        "text": "Ras Tanura"
+      },
+      "incorrect_overlapping_entities": [
+        {
+          "type": "LOC",
+          "start": 4,
+          "end_exclusive": 5,
+          "text": "Ras"
+        }
+      ]
+    },
+    {
+      "sequence_id": 1132,
+      "tokens": [
+        "Lula",
+        "I",
+        "85",
+        "25/12",
+        "Sidi",
+        "Kreir",
+        "/",
+        "Augusta",
+        "W100",
+        "Exxon",
+        "."
+      ],
+      "gold_entity": {
+        "type": "LOC",
+        "start": 4,
+        "end_exclusive": 6,
+        "text": "Sidi Kreir"
+      },
+      "incorrect_overlapping_entities": [
+        {
+          "type": "LOC",
+          "start": 4,
+          "end_exclusive": 5,
+          "text": "Sidi"
+        }
+      ]
+    },
+    {
+      "sequence_id": 1139,
+      "tokens": [
+        "A",
+        "city",
+        "official",
+        ",",
+        "who",
+        "declined",
+        "to",
+        "be",
+        "named",
+        ",",
+        "explained",
+        "that",
+        "Goldman",
+        ",",
+        "Sachs",
+        ",",
+        "which",
+        "this",
+        "summer",
+        "was",
+        "demoted",
+        "to",
+        "the",
+        "second",
+        "tier",
+        "of",
+        "the",
+        "syndicate",
+        ",",
+        "proposed",
+        "the",
+        "floating",
+        "rate",
+        "issue",
+        "and",
+        "as",
+        "a",
+        "result",
+        "was",
+        "promoted",
+        "to",
+        "book",
+        "runner",
+        "for",
+        "this",
+        "offering",
+        "."
+      ],
+      "gold_entity": {
+        "type": "ORG",
+        "start": 12,
+        "end_exclusive": 15,
+        "text": "Goldman , Sachs"
+      },
+      "incorrect_overlapping_entities": [
+        {
+          "type": "ORG",
+          "start": 12,
+          "end_exclusive": 13,
+          "text": "Goldman"
+        }
+      ]
+    },
+    {
+      "sequence_id": 1168,
+      "tokens": [
+        "PaineWebber",
+        "analyst",
+        "Marc",
+        "Cohen",
+        "said",
+        "he",
+        "lowered",
+        "his",
+        "rating",
+        "on",
+        "Newmont",
+        "to",
+        "neutral",
+        "from",
+        "attractive",
+        "today",
+        "because",
+        "if",
+        "Newmont",
+        "merged",
+        "with",
+        "Santa",
+        "Fe",
+        ",",
+        "investors",
+        "would",
+        "have",
+        "to",
+        "wait",
+        "until",
+        "the",
+        "second",
+        "half",
+        "of",
+        "1998",
+        "to",
+        "realize",
+        "earnings",
+        "accretion",
+        "."
+      ],
+      "gold_entity": {
+        "type": "ORG",
+        "start": 21,
+        "end_exclusive": 23,
+        "text": "Santa Fe"
+      },
+      "incorrect_overlapping_entities": [
+        {
+          "type": "ORG",
+          "start": 21,
+          "end_exclusive": 22,
+          "text": "Santa"
+        }
+      ]
+    },
+    {
+      "sequence_id": 1353,
+      "tokens": [
+        "He",
+        "took",
+        "over",
+        "there",
+        ",",
+        "and",
+        "took",
+        "control",
+        "of",
+        "the",
+        "red",
+        "button",
+        "controlling",
+        "nuclear",
+        "arms",
+        ",",
+        "in",
+        "December",
+        "1991",
+        "when",
+        "Mikhail",
+        "Gorbachev",
+        "resigned",
+        ",",
+        "marking",
+        "the",
+        "end",
+        "of",
+        "the",
+        "Soviet",
+        "Union",
+        "."
+      ],
+      "gold_entity": {
+        "type": "LOC",
+        "start": 29,
+        "end_exclusive": 31,
+        "text": "Soviet Union"
+      },
+      "incorrect_overlapping_entities": [
+        {
+          "type": "LOC",
+          "start": 29,
+          "end_exclusive": 30,
+          "text": "Soviet"
+        }
+      ]
+    },
+    {
+      "sequence_id": 1356,
+      "tokens": [
+        "Bomb",
+        "explodes",
+        "outside",
+        "home",
+        "of",
+        "expelled",
+        "Slovak",
+        "MP",
+        "."
+      ],
+      "gold_entity": {
+        "type": "MISC",
+        "start": 6,
+        "end_exclusive": 7,
+        "text": "Slovak"
+      },
+      "incorrect_overlapping_entities": [
+        {
+          "type": "MISC",
+          "start": 6,
+          "end_exclusive": 8,
+          "text": "Slovak MP"
+        }
+      ]
+    },
+    {
+      "sequence_id": 1406,
+      "tokens": [
+        "Simona",
+        "de",
+        "Logu"
+      ],
+      "gold_entity": {
+        "type": "PER",
+        "start": 0,
+        "end_exclusive": 3,
+        "text": "Simona de Logu"
+      },
+      "incorrect_overlapping_entities": [
+        {
+          "type": "PER",
+          "start": 0,
+          "end_exclusive": 1,
+          "text": "Simona"
+        }
+      ]
+    },
+    {
+      "sequence_id": 1444,
+      "tokens": [
+        "The",
+        "ministry",
+        "updated",
+        "port",
+        "conditions",
+        "and",
+        "shipping",
+        "warnings",
+        "for",
+        "the",
+        "Gulf",
+        "of",
+        "Mexico",
+        ",",
+        "Caribbean",
+        "and",
+        "Pacific",
+        "Coast",
+        "."
+      ],
+      "gold_entity": {
+        "type": "LOC",
+        "start": 10,
+        "end_exclusive": 13,
+        "text": "Gulf of Mexico"
+      },
+      "incorrect_overlapping_entities": [
+        {
+          "type": "LOC",
+          "start": 10,
+          "end_exclusive": 11,
+          "text": "Gulf"
+        }
+      ]
+    },
+    {
+      "sequence_id": 1449,
+      "tokens": [
+        "-",
+        "Gulf",
+        "of",
+        "Mexico",
+        ":"
+      ],
+      "gold_entity": {
+        "type": "LOC",
+        "start": 1,
+        "end_exclusive": 4,
+        "text": "Gulf of Mexico"
+      },
+      "incorrect_overlapping_entities": [
+        {
+          "type": "LOC",
+          "start": 1,
+          "end_exclusive": 2,
+          "text": "Gulf"
+        }
+      ]
+    },
+    {
+      "sequence_id": 1478,
+      "tokens": [
+        "The",
+        "Indonesian",
+        "government",
+        "has",
+        "condemned",
+        "the",
+        "inclusion",
+        "of",
+        "Ramos",
+        "Horta",
+        "in",
+        "the",
+        "award",
+        ",",
+        "and",
+        "Foreign",
+        "Minister",
+        "Ali",
+        "Alatas",
+        "said",
+        "on",
+        "Friday",
+        "that",
+        "Indonesia",
+        "would",
+        "not",
+        "be",
+        "represented",
+        "officially",
+        "at",
+        "the",
+        "ceremony",
+        "in",
+        "the",
+        "Norwegian",
+        "capital",
+        "."
+      ],
+      "gold_entity": {
+        "type": "PER",
+        "start": 8,
+        "end_exclusive": 10,
+        "text": "Ramos Horta"
+      },
+      "incorrect_overlapping_entities": [
+        {
+          "type": "PER",
+          "start": 8,
+          "end_exclusive": 9,
+          "text": "Ramos"
+        }
+      ]
+    },
+    {
+      "sequence_id": 1498,
+      "tokens": [
+        "Burmese",
+        "troops",
+        "and",
+        "riot",
+        "police",
+        "moved",
+        "in",
+        "to",
+        "disperse",
+        "a",
+        "student",
+        "street",
+        "protest",
+        "at",
+        "a",
+        "suburban",
+        "road",
+        "junction",
+        "near",
+        "the",
+        "Ranyon",
+        "(",
+        "Rangoon",
+        ")",
+        "University",
+        "early",
+        "on",
+        "Saturday",
+        ",",
+        "witnesses",
+        "said",
+        "."
+      ],
+      "gold_entity": {
+        "type": "ORG",
+        "start": 20,
+        "end_exclusive": 25,
+        "text": "Ranyon ( Rangoon ) University"
+      },
+      "incorrect_overlapping_entities": [
+        {
+          "type": "ORG",
+          "start": 24,
+          "end_exclusive": 25,
+          "text": "University"
+        }
+      ]
+    },
+    {
+      "sequence_id": 1516,
+      "tokens": [
+        "On",
+        "Tuesday",
+        "and",
+        "Wednesday",
+        ",",
+        "opposition",
+        "leader",
+        "Aung",
+        "San",
+        "Suu",
+        "Kyi",
+        "was",
+        "restricted",
+        "to",
+        "her",
+        "home",
+        "by",
+        "the",
+        "military",
+        "government",
+        "to",
+        "prevent",
+        "her",
+        "from",
+        "being",
+        "drawn",
+        "into",
+        "the",
+        "protests",
+        "."
+      ],
+      "gold_entity": {
+        "type": "PER",
+        "start": 7,
+        "end_exclusive": 11,
+        "text": "Aung San Suu Kyi"
+      },
+      "incorrect_overlapping_entities": [
+        {
+          "type": "PER",
+          "start": 7,
+          "end_exclusive": 10,
+          "text": "Aung San Suu"
+        }
+      ]
+    },
+    {
+      "sequence_id": 1637,
+      "tokens": [
+        "FSA",
+        "INSURED"
+      ],
+      "gold_entity": {
+        "type": "ORG",
+        "start": 0,
+        "end_exclusive": 1,
+        "text": "FSA"
+      },
+      "incorrect_overlapping_entities": [
+        {
+          "type": "ORG",
+          "start": 0,
+          "end_exclusive": 2,
+          "text": "FSA INSURED"
+        }
+      ]
+    },
+    {
+      "sequence_id": 1672,
+      "tokens": [
+        "In",
+        "March",
+        "1982",
+        ",",
+        "Mills",
+        "and",
+        "accomplice",
+        "Michael",
+        "Frederick",
+        "knocked",
+        "on",
+        "the",
+        "door",
+        "of",
+        "Lester",
+        "Lawhon",
+        "'s",
+        "trailer",
+        "in",
+        "an",
+        "attempt",
+        "to",
+        "rob",
+        "it",
+        ",",
+        "police",
+        "said",
+        "."
+      ],
+      "gold_entity": {
+        "type": "PER",
+        "start": 14,
+        "end_exclusive": 16,
+        "text": "Lester Lawhon"
+      },
+      "incorrect_overlapping_entities": [
+        {
+          "type": "PER",
+          "start": 14,
+          "end_exclusive": 15,
+          "text": "Lester"
+        }
+      ]
+    },
+    {
+      "sequence_id": 2059,
+      "tokens": [
+        "Mahammad",
+        "Rashid",
+        "was",
+        "whisked",
+        "from",
+        "Korydallos",
+        "maximum",
+        "security",
+        "prison",
+        "just",
+        "outside",
+        "Athens",
+        "to",
+        "the",
+        "airport",
+        "where",
+        "he",
+        "boarded",
+        "a",
+        "regular",
+        "Olympic",
+        "Airways",
+        "flight",
+        "to",
+        "Cairo",
+        "where",
+        "he",
+        "would",
+        "transit",
+        "to",
+        "Tunis",
+        "and",
+        "the",
+        "former",
+        "Palestine",
+        "Liberation",
+        "Organisation",
+        "headquarters",
+        "."
+      ],
+      "gold_entity": {
+        "type": "ORG",
+        "start": 20,
+        "end_exclusive": 22,
+        "text": "Olympic Airways"
+      },
+      "incorrect_overlapping_entities": [
+        {
+          "type": "ORG",
+          "start": 21,
+          "end_exclusive": 22,
+          "text": "Airways"
+        }
+      ]
+    },
+    {
+      "sequence_id": 2073,
+      "tokens": [
+        "Elif",
+        "Kaban"
+      ],
+      "gold_entity": {
+        "type": "PER",
+        "start": 0,
+        "end_exclusive": 2,
+        "text": "Elif Kaban"
+      },
+      "incorrect_overlapping_entities": [
+        {
+          "type": "PER",
+          "start": 0,
+          "end_exclusive": 1,
+          "text": "Elif"
+        }
+      ]
+    },
+    {
+      "sequence_id": 2121,
+      "tokens": [
+        "Investigators",
+        "have",
+        "said",
+        "the",
+        "explosion",
+        "bore",
+        "the",
+        "hallmarks",
+        "of",
+        "Algerian",
+        "Moslem",
+        "fundamentalists",
+        "who",
+        "staged",
+        "a",
+        "series",
+        "of",
+        "bombings",
+        "last",
+        "year",
+        "which",
+        "killed",
+        "eight",
+        "people",
+        "and",
+        "injured",
+        "more",
+        "than",
+        "160",
+        "."
+      ],
+      "gold_entity": {
+        "type": "MISC",
+        "start": 9,
+        "end_exclusive": 10,
+        "text": "Algerian"
+      },
+      "incorrect_overlapping_entities": [
+        {
+          "type": "MISC",
+          "start": 9,
+          "end_exclusive": 11,
+          "text": "Algerian Moslem"
+        }
+      ]
+    },
+    {
+      "sequence_id": 2121,
+      "tokens": [
+        "Investigators",
+        "have",
+        "said",
+        "the",
+        "explosion",
+        "bore",
+        "the",
+        "hallmarks",
+        "of",
+        "Algerian",
+        "Moslem",
+        "fundamentalists",
+        "who",
+        "staged",
+        "a",
+        "series",
+        "of",
+        "bombings",
+        "last",
+        "year",
+        "which",
+        "killed",
+        "eight",
+        "people",
+        "and",
+        "injured",
+        "more",
+        "than",
+        "160",
+        "."
+      ],
+      "gold_entity": {
+        "type": "MISC",
+        "start": 10,
+        "end_exclusive": 11,
+        "text": "Moslem"
+      },
+      "incorrect_overlapping_entities": [
+        {
+          "type": "MISC",
+          "start": 9,
+          "end_exclusive": 11,
+          "text": "Algerian Moslem"
+        }
+      ]
+    },
+    {
+      "sequence_id": 2140,
+      "tokens": [
+        "--",
+        "Soeren",
+        "Linding",
+        "Jakobsen",
+        ",",
+        "Copenhagen",
+        "newsroom",
+        "+45",
+        "33969650"
+      ],
+      "gold_entity": {
+        "type": "PER",
+        "start": 1,
+        "end_exclusive": 4,
+        "text": "Soeren Linding Jakobsen"
+      },
+      "incorrect_overlapping_entities": [
+        {
+          "type": "PER",
+          "start": 1,
+          "end_exclusive": 3,
+          "text": "Soeren Linding"
+        }
+      ]
+    },
+    {
+      "sequence_id": 2157,
+      "tokens": [
+        "German",
+        "Jan-August",
+        "coffee",
+        "imports",
+        "detailed",
+        "."
+      ],
+      "gold_entity": {
+        "type": "MISC",
+        "start": 0,
+        "end_exclusive": 1,
+        "text": "German"
+      },
+      "incorrect_overlapping_entities": [
+        {
+          "type": "MISC",
+          "start": 0,
+          "end_exclusive": 2,
+          "text": "German Jan-August"
+        }
+      ]
+    },
+    {
+      "sequence_id": 2293,
+      "tokens": [
+        "An",
+        "assessment",
+        "group",
+        "made",
+        "up",
+        "of",
+        "the",
+        "State",
+        "Council",
+        "'s",
+        "Port",
+        "Office",
+        ",",
+        "the",
+        "Civil",
+        "Aviation",
+        "Administration",
+        "of",
+        "China",
+        ",",
+        "the",
+        "General",
+        "Administration",
+        "of",
+        "Customs",
+        "and",
+        "other",
+        "authorities",
+        "had",
+        "granted",
+        "the",
+        "airport",
+        "permission",
+        "to",
+        "handle",
+        "foreign",
+        "aircraft",
+        ",",
+        "Xinhua",
+        "said",
+        "."
+      ],
+      "gold_entity": {
+        "type": "ORG",
+        "start": 14,
+        "end_exclusive": 19,
+        "text": "Civil Aviation Administration of China"
+      },
+      "incorrect_overlapping_entities": [
+        {
+          "type": "ORG",
+          "start": 14,
+          "end_exclusive": 17,
+          "text": "Civil Aviation Administration"
+        }
+      ]
+    },
+    {
+      "sequence_id": 2321,
+      "tokens": [
+        "The",
+        "first",
+        "source",
+        "also",
+        "said",
+        "Bre-X",
+        "had",
+        "until",
+        "December",
+        "21",
+        "to",
+        "submit",
+        "to",
+        "the",
+        "Indonesian",
+        "Mines",
+        "and",
+        "Energy",
+        "Ministry",
+        "a",
+        "feasibility",
+        "study",
+        "on",
+        "the",
+        "central",
+        "region",
+        "of",
+        "the",
+        "Busang",
+        "property",
+        ",",
+        "estimated",
+        "to",
+        "contain",
+        "2.6",
+        "million",
+        "ounces",
+        "of",
+        "gold",
+        "."
+      ],
+      "gold_entity": {
+        "type": "ORG",
+        "start": 14,
+        "end_exclusive": 19,
+        "text": "Indonesian Mines and Energy Ministry"
+      },
+      "incorrect_overlapping_entities": [
+        {
+          "type": "ORG",
+          "start": 14,
+          "end_exclusive": 16,
+          "text": "Indonesian Mines"
+        }
+      ]
+    },
+    {
+      "sequence_id": 2439,
+      "tokens": [
+        "The",
+        "tandem",
+        "of",
+        "reigning",
+        "U.S.",
+        "Amateur",
+        "champions",
+        "Kelli",
+        "Kuehne",
+        "and",
+        "Tiger",
+        "Woods",
+        "were",
+        "another",
+        "shot",
+        "back",
+        "at",
+        "12-under",
+        "130",
+        "."
+      ],
+      "gold_entity": {
+        "type": "PER",
+        "start": 7,
+        "end_exclusive": 9,
+        "text": "Kelli Kuehne"
+      },
+      "incorrect_overlapping_entities": [
+        {
+          "type": "PER",
+          "start": 7,
+          "end_exclusive": 8,
+          "text": "Kelli"
+        }
+      ]
+    },
+    {
+      "sequence_id": 2598,
+      "tokens": [
+        "Canada",
+        "I",
+        ",",
+        "represented",
+        "by",
+        "Pierre",
+        "Lueders",
+        "and",
+        "breakman",
+        "Dave",
+        "MacEachern",
+        ",",
+        "completed",
+        "the",
+        "third",
+        "World",
+        "cup",
+        "event",
+        "of",
+        "the",
+        "winter",
+        "a",
+        "further",
+        "one-hundredth",
+        "of",
+        "a",
+        "second",
+        "behind",
+        "the",
+        "Italians",
+        "."
+      ],
+      "gold_entity": {
+        "type": "MISC",
+        "start": 15,
+        "end_exclusive": 17,
+        "text": "World cup"
+      },
+      "incorrect_overlapping_entities": [
+        {
+          "type": "MISC",
+          "start": 15,
+          "end_exclusive": 16,
+          "text": "World"
+        }
+      ]
+    },
+    {
+      "sequence_id": 2783,
+      "tokens": [
+        "Winters",
+        "(",
+        "Dundee",
+        "United",
+        ")",
+        ",",
+        "Paolo",
+        "Di",
+        "Canio",
+        "(",
+        "Celtic",
+        ")",
+        "."
+      ],
+      "gold_entity": {
+        "type": "PER",
+        "start": 6,
+        "end_exclusive": 9,
+        "text": "Paolo Di Canio"
+      },
+      "incorrect_overlapping_entities": [
+        {
+          "type": "PER",
+          "start": 6,
+          "end_exclusive": 8,
+          "text": "Paolo Di"
+        }
+      ]
+    },
+    {
+      "sequence_id": 2857,
+      "tokens": [
+        "The",
+        "34-year-old",
+        "winger",
+        "played",
+        "his",
+        "final",
+        "game",
+        "in",
+        "a",
+        "Wallaby",
+        "jersey",
+        "on",
+        "Saturday",
+        "but",
+        "is",
+        "currently",
+        "a",
+        "target",
+        "for",
+        "clubs",
+        "eager",
+        "to",
+        "match",
+        "London",
+        "side",
+        "Saracens",
+        "who",
+        "have",
+        "already",
+        "snapped",
+        "up",
+        "Francois",
+        "Pienaar",
+        ",",
+        "Michael",
+        "Lynagh",
+        "and",
+        "Philippe",
+        "Sella",
+        "."
+      ],
+      "gold_entity": {
+        "type": "PER",
+        "start": 31,
+        "end_exclusive": 33,
+        "text": "Francois Pienaar"
+      },
+      "incorrect_overlapping_entities": [
+        {
+          "type": "PER",
+          "start": 31,
+          "end_exclusive": 32,
+          "text": "Francois"
+        }
+      ]
+    },
+    {
+      "sequence_id": 3070,
+      "tokens": [
+        "Postponed",
+        ":",
+        "Forfar",
+        "v",
+        "Alloa",
+        ",",
+        "Inverness",
+        "Thistle",
+        "v",
+        "Queen",
+        "'s",
+        "Park"
+      ],
+      "gold_entity": {
+        "type": "ORG",
+        "start": 9,
+        "end_exclusive": 12,
+        "text": "Queen 's Park"
+      },
+      "incorrect_overlapping_entities": [
+        {
+          "type": "ORG",
+          "start": 9,
+          "end_exclusive": 11,
+          "text": "Queen 's"
+        }
+      ]
+    },
+    {
+      "sequence_id": 3199,
+      "tokens": [
+        "South",
+        "Korea",
+        ":",
+        "1",
+        "-",
+        "Kim",
+        "Byung",
+        "Ji",
+        ";",
+        "2",
+        "-",
+        "Kim",
+        "Pan",
+        "Keun",
+        ";",
+        "5",
+        "-",
+        "Huh",
+        "Ki",
+        "Tae",
+        ";",
+        "8",
+        "-",
+        "Roh",
+        "Sang",
+        "Rae",
+        "(",
+        "7",
+        "-",
+        "Sin",
+        "Tae",
+        "Yong",
+        "33",
+        ")",
+        ";",
+        "9",
+        "-",
+        "Kim",
+        "Do",
+        "Hoon",
+        ";",
+        "11",
+        "-",
+        "Ko",
+        "Jeong",
+        "Woon",
+        ";",
+        "17",
+        "-",
+        "Ha",
+        "Seok",
+        "Ju",
+        ";",
+        "18",
+        "-",
+        "Hwang",
+        "Sun",
+        "Hong",
+        ";",
+        "22",
+        "-",
+        "Lee",
+        "Young",
+        "Jin",
+        ";",
+        "23",
+        "-",
+        "Yoo",
+        "Sang",
+        "Chul",
+        ";",
+        "24",
+        "-",
+        "Kim",
+        "Joo",
+        "Sung",
+        "."
+      ],
+      "gold_entity": {
+        "type": "PER",
+        "start": 55,
+        "end_exclusive": 58,
+        "text": "Hwang Sun Hong"
+      },
+      "incorrect_overlapping_entities": [
+        {
+          "type": "PER",
+          "start": 55,
+          "end_exclusive": 57,
+          "text": "Hwang Sun"
+        }
+      ]
+    },
+    {
+      "sequence_id": 3238,
+      "tokens": [
+        "South",
+        "Korea",
+        "4",
+        "Indonesia",
+        "2",
+        "(",
+        "3-0",
+        ")"
+      ],
+      "gold_entity": {
+        "type": "LOC",
+        "start": 0,
+        "end_exclusive": 2,
+        "text": "South Korea"
+      },
+      "incorrect_overlapping_entities": [
+        {
+          "type": "LOC",
+          "start": 0,
+          "end_exclusive": 1,
+          "text": "South"
+        }
+      ]
+    },
+    {
+      "sequence_id": 3240,
+      "tokens": [
+        "South",
+        "Korea",
+        "-",
+        "Kim",
+        "Do",
+        "Hoon",
+        "5",
+        ",",
+        "Hwang",
+        "Sun",
+        "Hong",
+        "7",
+        "and",
+        "15",
+        ",",
+        "Koo"
+      ],
+      "gold_entity": {
+        "type": "PER",
+        "start": 3,
+        "end_exclusive": 6,
+        "text": "Kim Do Hoon"
+      },
+      "incorrect_overlapping_entities": [
+        {
+          "type": "PER",
+          "start": 3,
+          "end_exclusive": 4,
+          "text": "Kim"
+        }
+      ]
+    },
+    {
+      "sequence_id": 3315,
+      "tokens": [
+        "Indiana",
+        "86",
+        "GOLDEN",
+        "STATE",
+        "71"
+      ],
+      "gold_entity": {
+        "type": "ORG",
+        "start": 2,
+        "end_exclusive": 4,
+        "text": "GOLDEN STATE"
+      },
+      "incorrect_overlapping_entities": [
+        {
+          "type": "ORG",
+          "start": 2,
+          "end_exclusive": 3,
+          "text": "GOLDEN"
+        }
+      ]
+    },
+    {
+      "sequence_id": 3399,
+      "tokens": [
+        "Real",
+        "Madrid",
+        "'s",
+        "Balkan",
+        "strike",
+        "force",
+        "of",
+        "Davor",
+        "Suker",
+        "and",
+        "Predrag",
+        "Mijatovic",
+        "shot",
+        "their",
+        "side",
+        "to",
+        "a",
+        "2-0",
+        "win",
+        "over",
+        "Barcelona",
+        "in",
+        "Spain",
+        "'s",
+        "old",
+        "firm",
+        "game",
+        "on",
+        "Saturday",
+        "."
+      ],
+      "gold_entity": {
+        "type": "PER",
+        "start": 10,
+        "end_exclusive": 12,
+        "text": "Predrag Mijatovic"
+      },
+      "incorrect_overlapping_entities": [
+        {
+          "type": "PER",
+          "start": 10,
+          "end_exclusive": 11,
+          "text": "Predrag"
+        }
+      ]
+    }
+  ],
+  "regressions": [
+    {
+      "sequence_id": 12,
+      "tokens": [
+        "Defender",
+        "Hassan",
+        "Abbas",
+        "rose",
+        "to",
+        "intercept",
+        "a",
+        "long",
+        "ball",
+        "into",
+        "the",
+        "area",
+        "in",
+        "the",
+        "84th",
+        "minute",
+        "but",
+        "only",
+        "managed",
+        "to",
+        "divert",
+        "it",
+        "into",
+        "the",
+        "top",
+        "corner",
+        "of",
+        "Bitar",
+        "'s",
+        "goal",
+        "."
+      ],
+      "gold_entity": {
+        "type": "PER",
+        "start": 1,
+        "end_exclusive": 3,
+        "text": "Hassan Abbas"
+      },
+      "incorrect_overlapping_entities": [
+        {
+          "type": "PER",
+          "start": 0,
+          "end_exclusive": 3,
+          "text": "Defender Hassan Abbas"
+        }
+      ]
+    },
+    {
+      "sequence_id": 39,
+      "tokens": [
+        "Defender",
+        "Hassan",
+        "Abbas",
+        "rose",
+        "to",
+        "intercept",
+        "a",
+        "long",
+        "ball",
+        "into",
+        "the",
+        "area",
+        "in",
+        "the",
+        "84th",
+        "minute",
+        "but",
+        "only",
+        "managed",
+        "to",
+        "divert",
+        "it",
+        "into",
+        "the",
+        "top",
+        "corner",
+        "of",
+        "Bitar",
+        "'s",
+        "goal",
+        "."
+      ],
+      "gold_entity": {
+        "type": "PER",
+        "start": 1,
+        "end_exclusive": 3,
+        "text": "Hassan Abbas"
+      },
+      "incorrect_overlapping_entities": [
+        {
+          "type": "PER",
+          "start": 0,
+          "end_exclusive": 3,
+          "text": "Defender Hassan Abbas"
+        }
+      ]
+    },
+    {
+      "sequence_id": 48,
+      "tokens": [
+        "FREESTYLE",
+        "SKIING-WORLD",
+        "CUP",
+        "MOGUL",
+        "RESULTS",
+        "."
+      ],
+      "gold_entity": {
+        "type": "MISC",
+        "start": 1,
+        "end_exclusive": 3,
+        "text": "SKIING-WORLD CUP"
+      },
+      "incorrect_overlapping_entities": [
+        {
+          "type": "MISC",
+          "start": 0,
+          "end_exclusive": 3,
+          "text": "FREESTYLE SKIING-WORLD CUP"
+        }
+      ]
+    },
+    {
+      "sequence_id": 137,
+      "tokens": [
+        "SOCCER",
+        "-",
+        "ENGLISH",
+        "F.A.",
+        "CUP",
+        "SECOND",
+        "ROUND",
+        "RESULT",
+        "."
+      ],
+      "gold_entity": {
+        "type": "MISC",
+        "start": 2,
+        "end_exclusive": 5,
+        "text": "ENGLISH F.A. CUP"
+      },
+      "incorrect_overlapping_entities": [
+        {
+          "type": "MISC",
+          "start": 2,
+          "end_exclusive": 3,
+          "text": "ENGLISH"
+        },
+        {
+          "type": "MISC",
+          "start": 3,
+          "end_exclusive": 5,
+          "text": "F.A. CUP"
+        }
+      ]
+    },
+    {
+      "sequence_id": 215,
+      "tokens": [
+        "Midfielder",
+        "Valentin",
+        "Stefan",
+        "and",
+        "striker",
+        "Viorel",
+        "Ion",
+        "of",
+        "Otelul",
+        "Galati",
+        "and",
+        "defender",
+        "Liviu",
+        "Ciobotariu",
+        "of",
+        "National",
+        "Bucharest",
+        "are",
+        "the",
+        "newcomers",
+        "for",
+        "the",
+        "European",
+        "group",
+        "eight",
+        "clash",
+        "in",
+        "Macedonia",
+        "on",
+        "December",
+        "14",
+        "."
+      ],
+      "gold_entity": {
+        "type": "ORG",
+        "start": 15,
+        "end_exclusive": 17,
+        "text": "National Bucharest"
+      },
+      "incorrect_overlapping_entities": [
+        {
+          "type": "ORG",
+          "start": 12,
+          "end_exclusive": 17,
+          "text": "Liviu Ciobotariu of National Bucharest"
+        }
+      ]
+    },
+    {
+      "sequence_id": 421,
+      "tokens": [
+        "Philadelphia",
+        ",",
+        "which",
+        "fell",
+        "from",
+        "an",
+        "NFC",
+        "East",
+        "tie",
+        "with",
+        "the",
+        "Dallas",
+        "Cowboys",
+        "and",
+        "Washington",
+        "Redskins",
+        ",",
+        "go",
+        "on",
+        "the",
+        "road",
+        "against",
+        "the",
+        "New",
+        "York",
+        "Jets",
+        "and",
+        "then",
+        "entertain",
+        "Arizona",
+        "."
+      ],
+      "gold_entity": {
+        "type": "ORG",
+        "start": 11,
+        "end_exclusive": 13,
+        "text": "Dallas Cowboys"
+      },
+      "incorrect_overlapping_entities": [
+        {
+          "type": "ORG",
+          "start": 11,
+          "end_exclusive": 16,
+          "text": "Dallas Cowboys and Washington Redskins"
+        }
+      ]
+    },
+    {
+      "sequence_id": 607,
+      "tokens": [
+        "Schalke",
+        "04",
+        "17",
+        "7",
+        "4",
+        "6",
+        "25",
+        "26",
+        "25"
+      ],
+      "gold_entity": {
+        "type": "ORG",
+        "start": 0,
+        "end_exclusive": 2,
+        "text": "Schalke 04"
+      },
+      "incorrect_overlapping_entities": [
+        {
+          "type": "ORG",
+          "start": 0,
+          "end_exclusive": 1,
+          "text": "Schalke"
+        }
+      ]
+    },
+    {
+      "sequence_id": 791,
+      "tokens": [
+        "SOCCER",
+        "-",
+        "SPAIN",
+        "PICK",
+        "UNCAPPED",
+        "ARMANDO",
+        "FOR",
+        "WORLD",
+        "CUP",
+        "CLASH",
+        "."
+      ],
+      "gold_entity": {
+        "type": "MISC",
+        "start": 7,
+        "end_exclusive": 9,
+        "text": "WORLD CUP"
+      },
+      "incorrect_overlapping_entities": [
+        {
+          "type": "MISC",
+          "start": 7,
+          "end_exclusive": 10,
+          "text": "WORLD CUP CLASH"
+        }
+      ]
+    },
+    {
+      "sequence_id": 820,
+      "tokens": [
+        "Italian",
+        "Serie",
+        "A",
+        "games",
+        "to",
+        "be",
+        "played",
+        "on",
+        "Sunday",
+        "(",
+        "league",
+        "positions",
+        "in",
+        "parentheses",
+        ",",
+        "all",
+        "kick-",
+        "off",
+        "times",
+        "GMT",
+        ")",
+        ":"
+      ],
+      "gold_entity": {
+        "type": "MISC",
+        "start": 0,
+        "end_exclusive": 1,
+        "text": "Italian"
+      },
+      "incorrect_overlapping_entities": [
+        {
+          "type": "MISC",
+          "start": 0,
+          "end_exclusive": 2,
+          "text": "Italian Serie"
+        }
+      ]
+    },
+    {
+      "sequence_id": 845,
+      "tokens": [
+        "All-conquering",
+        "Juventus",
+        "field",
+        "their",
+        "most",
+        "recent",
+        "signing",
+        ",",
+        "Portuguese",
+        "defender",
+        "Dimas",
+        ",",
+        "while",
+        "Alessandro",
+        "Del",
+        "Piero",
+        "and",
+        "Croat",
+        "Alen",
+        "Boksic",
+        "lead",
+        "the",
+        "attack",
+        "."
+      ],
+      "gold_entity": {
+        "type": "ORG",
+        "start": 1,
+        "end_exclusive": 2,
+        "text": "Juventus"
+      },
+      "incorrect_overlapping_entities": [
+        {
+          "type": "ORG",
+          "start": 0,
+          "end_exclusive": 2,
+          "text": "All-conquering Juventus"
+        }
+      ]
+    },
+    {
+      "sequence_id": 958,
+      "tokens": [
+        "Earlier",
+        "this",
+        "year",
+        "South",
+        "African",
+        "Breweries",
+        "Ltd",
+        "(",
+        "SAB",
+        ")",
+        "bought",
+        "strategic",
+        "stakes",
+        "in",
+        "the",
+        "unlisted",
+        "Lech",
+        "and",
+        "Tychy",
+        "brewers",
+        ",",
+        "which",
+        "together",
+        "hold",
+        "more",
+        "than",
+        "20",
+        "percent",
+        "of",
+        "the",
+        "market",
+        ",",
+        "and",
+        "Australia",
+        "'s",
+        "Brewpole",
+        "BV",
+        "has",
+        "a",
+        "controlling",
+        "stake",
+        "in",
+        "Poland",
+        "'s",
+        "larges",
+        "t",
+        "brewery",
+        ",",
+        "Elbrewery",
+        "Company",
+        "Ltd.",
+        "(",
+        "EB",
+        ")",
+        "."
+      ],
+      "gold_entity": {
+        "type": "ORG",
+        "start": 16,
+        "end_exclusive": 17,
+        "text": "Lech"
+      },
+      "incorrect_overlapping_entities": [
+        {
+          "type": "ORG",
+          "start": 16,
+          "end_exclusive": 19,
+          "text": "Lech and Tychy"
+        }
+      ]
+    },
+    {
+      "sequence_id": 1153,
+      "tokens": [
+        "Homestake",
+        "Mining",
+        "Co",
+        "tops",
+        "Wall",
+        "Street",
+        "'s",
+        "list",
+        "as",
+        "the",
+        "most",
+        "likely",
+        "white",
+        "knight",
+        "buyer",
+        "for",
+        "Santa",
+        "Fe",
+        "Pacific",
+        "Gold",
+        "Corp",
+        "if",
+        "Santa",
+        "Fe",
+        "rejects",
+        "unsolicited",
+        "suitor",
+        "Newmont",
+        "Mining",
+        "Corp",
+        "."
+      ],
+      "gold_entity": {
+        "type": "ORG",
+        "start": 0,
+        "end_exclusive": 3,
+        "text": "Homestake Mining Co"
+      },
+      "incorrect_overlapping_entities": [
+        {
+          "type": "ORG",
+          "start": 0,
+          "end_exclusive": 6,
+          "text": "Homestake Mining Co tops Wall Street"
+        }
+      ]
+    },
+    {
+      "sequence_id": 1191,
+      "tokens": [
+        "Lieutenant-General",
+        "Maurice",
+        "Baril",
+        "told",
+        "a",
+        "news",
+        "conference",
+        "in",
+        "Nairobi",
+        "his",
+        "main",
+        "concern",
+        "was",
+        "for",
+        "a",
+        "large",
+        "group",
+        "of",
+        "about",
+        "150,000",
+        "refugees",
+        "living",
+        "off",
+        "the",
+        "land",
+        "in",
+        "a",
+        "valley",
+        "about",
+        "65",
+        "km",
+        "(",
+        "40",
+        "miles",
+        ")",
+        "west",
+        "of",
+        "the",
+        "eastern",
+        "city",
+        "of",
+        "Goma",
+        "."
+      ],
+      "gold_entity": {
+        "type": "PER",
+        "start": 1,
+        "end_exclusive": 3,
+        "text": "Maurice Baril"
+      },
+      "incorrect_overlapping_entities": [
+        {
+          "type": "PER",
+          "start": 0,
+          "end_exclusive": 3,
+          "text": "Lieutenant-General Maurice Baril"
+        }
+      ]
+    },
+    {
+      "sequence_id": 1329,
+      "tokens": [
+        "Estonian",
+        "Tallinna",
+        "Pank",
+        "11-mo",
+        "net",
+        "46.6",
+        "mln",
+        "kroons",
+        "."
+      ],
+      "gold_entity": {
+        "type": "ORG",
+        "start": 1,
+        "end_exclusive": 3,
+        "text": "Tallinna Pank"
+      },
+      "incorrect_overlapping_entities": [
+        {
+          "type": "ORG",
+          "start": 0,
+          "end_exclusive": 3,
+          "text": "Estonian Tallinna Pank"
+        }
+      ]
+    },
+    {
+      "sequence_id": 1376,
+      "tokens": [
+        "\"",
+        "The",
+        "banks",
+        "are",
+        "already",
+        "preparing",
+        "for",
+        "the",
+        "December",
+        "10",
+        "tax",
+        "payment",
+        ",",
+        "\"",
+        "said",
+        "Budapest",
+        "Bank",
+        "'s",
+        "Sandor",
+        "Tolonics",
+        ".",
+        "\""
+      ],
+      "gold_entity": {
+        "type": "LOC",
+        "start": 15,
+        "end_exclusive": 16,
+        "text": "Budapest"
+      },
+      "incorrect_overlapping_entities": [
+        {
+          "type": "LOC",
+          "start": 15,
+          "end_exclusive": 17,
+          "text": "Budapest Bank"
+        }
+      ]
+    },
+    {
+      "sequence_id": 1387,
+      "tokens": [
+        "Then",
+        "once",
+        "we",
+        "saw",
+        "the",
+        "Dow",
+        "(",
+        "Jones",
+        "industrial",
+        "average",
+        ")",
+        "was",
+        "not",
+        "about",
+        "to",
+        "crash",
+        ",",
+        "some",
+        "buyers",
+        "stepped",
+        "in",
+        ",",
+        "\"",
+        "said",
+        "a",
+        "trader",
+        ",",
+        "referring",
+        "to",
+        "Federal",
+        "Reserve",
+        "Chairman",
+        "Alan",
+        "Greenspan",
+        ",",
+        "whose",
+        "comments",
+        "that",
+        "assets",
+        "were",
+        "\"",
+        "irrationally",
+        "exhuberant",
+        "\"",
+        "upset",
+        "financial",
+        "markets",
+        "worldwide",
+        "."
+      ],
+      "gold_entity": {
+        "type": "MISC",
+        "start": 5,
+        "end_exclusive": 6,
+        "text": "Dow"
+      },
+      "incorrect_overlapping_entities": [
+        {
+          "type": "MISC",
+          "start": 5,
+          "end_exclusive": 8,
+          "text": "Dow ( Jones"
+        }
+      ]
+    },
+    {
+      "sequence_id": 1738,
+      "tokens": [
+        "NYMEX",
+        "Henry",
+        "Hub",
+        "natgas",
+        "futures",
+        "settled",
+        "significantly",
+        "lower",
+        "Friday",
+        ",",
+        "pressured",
+        "early",
+        "by",
+        "profit",
+        "taking",
+        "and",
+        "driven",
+        "even",
+        "lower",
+        "late",
+        "by",
+        "the",
+        "National",
+        "Weather",
+        "Service",
+        "'s",
+        "bearish",
+        "six",
+        "to",
+        "10",
+        "day",
+        "forecast",
+        ",",
+        "sources",
+        "said",
+        "."
+      ],
+      "gold_entity": {
+        "type": "ORG",
+        "start": 0,
+        "end_exclusive": 1,
+        "text": "NYMEX"
+      },
+      "incorrect_overlapping_entities": [
+        {
+          "type": "ORG",
+          "start": 0,
+          "end_exclusive": 3,
+          "text": "NYMEX Henry Hub"
+        }
+      ]
+    },
+    {
+      "sequence_id": 1864,
+      "tokens": [
+        "Mussolini",
+        ",",
+        "who",
+        "sits",
+        "in",
+        "the",
+        "Chamber",
+        ",",
+        "told",
+        "La",
+        "Stampa",
+        "newspaper",
+        "last",
+        "month",
+        "after",
+        "quitting",
+        "AN",
+        "'s",
+        "parliamentary",
+        "party",
+        "that",
+        "she",
+        "was",
+        "considering",
+        "joining",
+        "the",
+        "neo-fascist",
+        "Social",
+        "Movement",
+        "(",
+        "MS-Fiamma",
+        ")",
+        "formed",
+        "by",
+        "some",
+        "of",
+        "the",
+        "Duce",
+        "'s",
+        "World",
+        "War",
+        "Two",
+        "followers",
+        "."
+      ],
+      "gold_entity": {
+        "type": "MISC",
+        "start": 39,
+        "end_exclusive": 42,
+        "text": "World War Two"
+      },
+      "incorrect_overlapping_entities": [
+        {
+          "type": "MISC",
+          "start": 37,
+          "end_exclusive": 42,
+          "text": "Duce 's World War Two"
+        }
+      ]
+    },
+    {
+      "sequence_id": 1920,
+      "tokens": [
+        "High-flying",
+        "Italy",
+        "topped",
+        "the",
+        "league",
+        "in",
+        "a",
+        "week",
+        "of",
+        "meagre",
+        "returns",
+        "on",
+        "government",
+        "bonds",
+        ",",
+        "Salomon",
+        "Brothers",
+        "said",
+        "on",
+        "Friday",
+        "."
+      ],
+      "gold_entity": {
+        "type": "LOC",
+        "start": 1,
+        "end_exclusive": 2,
+        "text": "Italy"
+      },
+      "incorrect_overlapping_entities": [
+        {
+          "type": "LOC",
+          "start": 0,
+          "end_exclusive": 2,
+          "text": "High-flying Italy"
+        }
+      ]
+    },
+    {
+      "sequence_id": 1944,
+      "tokens": [
+        "Relations",
+        "between",
+        "Chancellor",
+        "of",
+        "the",
+        "Exchequer",
+        "Kenneth",
+        "Clarke",
+        "and",
+        "Prime",
+        "Minister",
+        "John",
+        "Major",
+        "are",
+        "good",
+        "despite",
+        "media",
+        "reports",
+        "of",
+        "a",
+        "rift",
+        "over",
+        "European",
+        "policy",
+        ",",
+        "a",
+        "spokesman",
+        "for",
+        "Major",
+        "'s",
+        "office",
+        "said",
+        "on",
+        "Friday",
+        "."
+      ],
+      "gold_entity": {
+        "type": "PER",
+        "start": 11,
+        "end_exclusive": 13,
+        "text": "John Major"
+      },
+      "incorrect_overlapping_entities": [
+        {
+          "type": "PER",
+          "start": 11,
+          "end_exclusive": 12,
+          "text": "John"
+        }
+      ]
+    },
+    {
+      "sequence_id": 2184,
+      "tokens": [
+        "The",
+        "John",
+        "Lewis",
+        "Partnership",
+        "said",
+        "its",
+        "UK",
+        "department",
+        "store",
+        "sales",
+        "rose",
+        "4.5",
+        "percent",
+        "in",
+        "the",
+        "week",
+        "to",
+        "November",
+        "30",
+        "compared",
+        "with",
+        "the",
+        "same",
+        "week",
+        "a",
+        "year",
+        "earlier",
+        "."
+      ],
+      "gold_entity": {
+        "type": "PER",
+        "start": 1,
+        "end_exclusive": 3,
+        "text": "John Lewis"
+      },
+      "incorrect_overlapping_entities": [
+        {
+          "type": "PER",
+          "start": 1,
+          "end_exclusive": 4,
+          "text": "John Lewis Partnership"
+        }
+      ]
+    },
+    {
+      "sequence_id": 2238,
+      "tokens": [
+        "Peters",
+        "left",
+        "a",
+        "meeting",
+        "between",
+        "NZ",
+        "First",
+        "and",
+        "National",
+        "negotiators",
+        "to",
+        "spend",
+        "20",
+        "minutes",
+        "speaking",
+        "to",
+        "Labour",
+        "leader",
+        "Helen",
+        "Clark",
+        "."
+      ],
+      "gold_entity": {
+        "type": "ORG",
+        "start": 5,
+        "end_exclusive": 7,
+        "text": "NZ First"
+      },
+      "incorrect_overlapping_entities": [
+        {
+          "type": "ORG",
+          "start": 5,
+          "end_exclusive": 9,
+          "text": "NZ First and National"
+        }
+      ]
+    },
+    {
+      "sequence_id": 2238,
+      "tokens": [
+        "Peters",
+        "left",
+        "a",
+        "meeting",
+        "between",
+        "NZ",
+        "First",
+        "and",
+        "National",
+        "negotiators",
+        "to",
+        "spend",
+        "20",
+        "minutes",
+        "speaking",
+        "to",
+        "Labour",
+        "leader",
+        "Helen",
+        "Clark",
+        "."
+      ],
+      "gold_entity": {
+        "type": "ORG",
+        "start": 8,
+        "end_exclusive": 9,
+        "text": "National"
+      },
+      "incorrect_overlapping_entities": [
+        {
+          "type": "ORG",
+          "start": 5,
+          "end_exclusive": 9,
+          "text": "NZ First and National"
+        }
+      ]
+    },
+    {
+      "sequence_id": 2293,
+      "tokens": [
+        "An",
+        "assessment",
+        "group",
+        "made",
+        "up",
+        "of",
+        "the",
+        "State",
+        "Council",
+        "'s",
+        "Port",
+        "Office",
+        ",",
+        "the",
+        "Civil",
+        "Aviation",
+        "Administration",
+        "of",
+        "China",
+        ",",
+        "the",
+        "General",
+        "Administration",
+        "of",
+        "Customs",
+        "and",
+        "other",
+        "authorities",
+        "had",
+        "granted",
+        "the",
+        "airport",
+        "permission",
+        "to",
+        "handle",
+        "foreign",
+        "aircraft",
+        ",",
+        "Xinhua",
+        "said",
+        "."
+      ],
+      "gold_entity": {
+        "type": "ORG",
+        "start": 7,
+        "end_exclusive": 9,
+        "text": "State Council"
+      },
+      "incorrect_overlapping_entities": [
+        {
+          "type": "ORG",
+          "start": 7,
+          "end_exclusive": 12,
+          "text": "State Council 's Port Office"
+        }
+      ]
+    },
+    {
+      "sequence_id": 2336,
+      "tokens": [
+        "Bre-X",
+        "has",
+        "a",
+        "partnership",
+        "deal",
+        "with",
+        "PT",
+        "Panutan",
+        "Duta",
+        "of",
+        "the",
+        "Panutan",
+        "Group",
+        "run",
+        "by",
+        "President",
+        "Suharto",
+        "'s",
+        "eldest",
+        "son",
+        ",",
+        "Sigit",
+        "Harjojudanto",
+        ",",
+        "under",
+        "which",
+        "Panutan",
+        "would",
+        "receive",
+        "$",
+        "40",
+        "million",
+        "over",
+        "40",
+        "months",
+        "plus",
+        "a",
+        "10",
+        "percent",
+        "stake",
+        "Busang",
+        "'s",
+        "richest",
+        "parts",
+        "."
+      ],
+      "gold_entity": {
+        "type": "ORG",
+        "start": 11,
+        "end_exclusive": 13,
+        "text": "Panutan Group"
+      },
+      "incorrect_overlapping_entities": [
+        {
+          "type": "ORG",
+          "start": 6,
+          "end_exclusive": 13,
+          "text": "PT Panutan Duta of the Panutan Group"
+        }
+      ]
+    },
+    {
+      "sequence_id": 2337,
+      "tokens": [
+        "Barrick",
+        "has",
+        "teamed",
+        "up",
+        "with",
+        "a",
+        "construction",
+        "company",
+        "in",
+        "the",
+        "Citra",
+        "Group",
+        "of",
+        "Suharto",
+        "'s",
+        "eldest",
+        "daughter",
+        ",",
+        "Siti",
+        "Hardianti",
+        "Rukmana",
+        ",",
+        "in",
+        "what",
+        "Barrick",
+        "had",
+        "said",
+        "was",
+        "a",
+        "partnership",
+        "\"",
+        "to",
+        "prepare",
+        "us",
+        "for",
+        "a",
+        "potential",
+        "mining",
+        "development",
+        "project",
+        "\"",
+        "."
+      ],
+      "gold_entity": {
+        "type": "ORG",
+        "start": 10,
+        "end_exclusive": 12,
+        "text": "Citra Group"
+      },
+      "incorrect_overlapping_entities": [
+        {
+          "type": "ORG",
+          "start": 10,
+          "end_exclusive": 14,
+          "text": "Citra Group of Suharto"
+        }
+      ]
+    },
+    {
+      "sequence_id": 2564,
+      "tokens": [
+        "NORDIC",
+        "SKIING-WORLD",
+        "CUP",
+        "BIATHLON",
+        "RESULTS",
+        "."
+      ],
+      "gold_entity": {
+        "type": "MISC",
+        "start": 1,
+        "end_exclusive": 3,
+        "text": "SKIING-WORLD CUP"
+      },
+      "incorrect_overlapping_entities": [
+        {
+          "type": "MISC",
+          "start": 0,
+          "end_exclusive": 3,
+          "text": "NORDIC SKIING-WORLD CUP"
+        }
+      ]
+    },
+    {
+      "sequence_id": 2611,
+      "tokens": [
+        "BOBSLEIGH-WORLD",
+        "CUP",
+        "TWO-MAN",
+        "RESULTS",
+        "."
+      ],
+      "gold_entity": {
+        "type": "MISC",
+        "start": 0,
+        "end_exclusive": 2,
+        "text": "BOBSLEIGH-WORLD CUP"
+      },
+      "incorrect_overlapping_entities": [
+        {
+          "type": "MISC",
+          "start": 0,
+          "end_exclusive": 3,
+          "text": "BOBSLEIGH-WORLD CUP TWO-MAN"
+        }
+      ]
+    },
+    {
+      "sequence_id": 2653,
+      "tokens": [
+        "FREESTYLE",
+        "SKIING-WORLD",
+        "CUP",
+        "AERIALS",
+        "RESULTS",
+        "."
+      ],
+      "gold_entity": {
+        "type": "MISC",
+        "start": 1,
+        "end_exclusive": 3,
+        "text": "SKIING-WORLD CUP"
+      },
+      "incorrect_overlapping_entities": [
+        {
+          "type": "MISC",
+          "start": 0,
+          "end_exclusive": 3,
+          "text": "FREESTYLE SKIING-WORLD CUP"
+        }
+      ]
+    },
+    {
+      "sequence_id": 2667,
+      "tokens": [
+        "10.",
+        "Dmitri",
+        "Dashinski",
+        "Belarus",
+        ")",
+        "190.70"
+      ],
+      "gold_entity": {
+        "type": "PER",
+        "start": 1,
+        "end_exclusive": 3,
+        "text": "Dmitri Dashinski"
+      },
+      "incorrect_overlapping_entities": [
+        {
+          "type": "PER",
+          "start": 1,
+          "end_exclusive": 4,
+          "text": "Dmitri Dashinski Belarus"
+        }
+      ]
+    },
+    {
+      "sequence_id": 2939,
+      "tokens": [
+        "Queen",
+        "'s",
+        "Park",
+        "16",
+        "3",
+        "5",
+        "8",
+        "20",
+        "30",
+        "14"
+      ],
+      "gold_entity": {
+        "type": "ORG",
+        "start": 0,
+        "end_exclusive": 3,
+        "text": "Queen 's Park"
+      },
+      "incorrect_overlapping_entities": [
+        {
+          "type": "ORG",
+          "start": 0,
+          "end_exclusive": 4,
+          "text": "Queen 's Park 16"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "overall": {
+    "model": "transformer",
+    "precision": 0.8952565685064362,
+    "recall": 0.8989022662889519,
+    "f1": 0.897075713402244
+  },
+  "entity_report": {
+    "LOC": {
+      "precision": 0.936,
+      "recall": 0.9118705035971223,
+      "f1-score": 0.9237777102945642,
+      "support": 1668
+    },
+    "MISC": {
+      "precision": 0.7604871447902571,
+      "recall": 0.8005698005698005,
+      "f1-score": 0.7800138792505206,
+      "support": 702
+    },
+    "ORG": {
+      "precision": 0.8573099415204678,
+      "recall": 0.8826008428657435,
+      "f1-score": 0.869771581133195,
+      "support": 1661
+    },
+    "PER": {
+      "precision": 0.9567939887288667,
+      "recall": 0.9449598021026593,
+      "f1-score": 0.9508400746733043,
+      "support": 1617
+    },
+    "micro avg": {
+      "precision": 0.8952565685064362,
+      "recall": 0.8989022662889519,
+      "f1-score": 0.897075713402244,
+      "support": 5648
+    },
+    "macro avg": {
+      "precision": 0.8776477687598979,
+      "recall": 0.8850002372838314,
+      "f1-score": 0.881100811337896,
+      "support": 5648
+    },
+    "weighted avg": {
+      "precision": 0.8969967542993686,
+      "recall": 0.8989022662889519,
+      "f1-score": 0.8977744265251715,
+      "support": 5648
+    }
+  },
+  "split": "test",
+  "evaluation": "strict IOB2 seqeval"
+}

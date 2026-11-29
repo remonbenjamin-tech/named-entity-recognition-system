@@ -1,0 +1,54 @@
+{
+  "overall": {
+    "model": "bilstm_crf",
+    "precision": 0.8612267052650624,
+    "recall": 0.8427762039660056,
+    "f1": 0.8519015659955257
+  },
+  "entity_report": {
+    "LOC": {
+      "precision": 0.9330759330759331,
+      "recall": 0.8693045563549161,
+      "f1-score": 0.900062073246431,
+      "support": 1668
+    },
+    "MISC": {
+      "precision": 0.676056338028169,
+      "recall": 0.7521367521367521,
+      "f1-score": 0.7120701281186784,
+      "support": 702
+    },
+    "ORG": {
+      "precision": 0.8110377924415118,
+      "recall": 0.8139674894641782,
+      "f1-score": 0.8125,
+      "support": 1661
+    },
+    "PER": {
+      "precision": 0.9377049180327869,
+      "recall": 0.8843537414965986,
+      "f1-score": 0.9102482495225971,
+      "support": 1617
+    },
+    "micro avg": {
+      "precision": 0.8612267052650624,
+      "recall": 0.8427762039660056,
+      "f1-score": 0.8519015659955257,
+      "support": 5648
+    },
+    "macro avg": {
+      "precision": 0.8394687453946001,
+      "recall": 0.8299406348631112,
+      "f1-score": 0.8337201127219266,
+      "support": 5648
+    },
+    "weighted avg": {
+      "precision": 0.8665660112200423,
+      "recall": 0.8427762039660056,
+      "f1-score": 0.8538616656502123,
+      "support": 5648
+    }
+  },
+  "split": "test",
+  "evaluation": "strict IOB2 seqeval"
+}

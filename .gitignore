@@ -1,0 +1,37 @@
+# Python virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# VS Code
+.vscode/
+
+# Gradio local data
+.gradio/
+flagged/
+
+# Local datasets
+data/
+
+# Large pretrained embeddings
+embeddings/
+
+# Local model checkpoints
+models/
+
+# Generated artifacts
+artifacts/
+
+# Temporary files
+*.tmp
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Jupyter temporary checkpoints
+.ipynb_checkpoints/

@@ -1,0 +1,10 @@
+torch
+transformers==4.57.6
+datasets
+accelerate
+seqeval
+gradio>=6,<7
+numpy
+pandas
+matplotlib
+scikit-learn
